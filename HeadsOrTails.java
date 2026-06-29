@@ -1,4 +1,5 @@
 import java.util.Random;
+import java.util.Scanner;
 
 public class HeadsOrTails {
     public static void main(String[] args) {
@@ -6,6 +7,12 @@ public class HeadsOrTails {
         
         int headscount = 0;
         int tailscount = 0;
+
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Who are you?");
+        System.out.print("> ");
+        String name = scanner.nextLine();
+        System.out.println("Hello, " + name + "!");
 
         System.out.println("Tossing a coin...");
 
@@ -20,5 +27,12 @@ public class HeadsOrTails {
         }
 
         System.out.println("Heads: " + headscount + ", Tails: " + tailscount);
+
+        if (headscount > tailscount) {
+            System.out.println("You won!");
+        } else {
+            System.out.println("You lost!");
+        }
+
     }
 }
